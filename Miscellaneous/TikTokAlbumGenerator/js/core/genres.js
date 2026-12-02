@@ -110,7 +110,9 @@
         "Jazz Fusion": "Near-universal usage of electric guitars and keyboards coupled with influences from genres such as Rock, Rhythm & Blues, Funk, and Traditional Folk Music, and a relative degree of harmonic simplicity.",
         "Space Age Pop": "Inspired by the excitement and optimism of the Space Age during the 1950s and 1960s, frequently experimenting with futuristic sounds made possible by contemporary technology.",
         "Neo-Soul": "Emerged during the mid-to-late 1990s; defined by a combination of Soul with the rhythmic percussion and groove of Hip Hop.",
-        "Hip Hop": "Emerged primarily on the United States East Coast in African-American communities in the late 1970s; emphasizes rhythmic beat patterns and a type of spoken vocal delivery known as rapping."
+        "Hip Hop": "Emerged primarily on the United States East Coast in African-American communities in the late 1970s; emphasizes rhythmic beat patterns and a type of spoken vocal delivery known as rapping.",
+        "Grunge": "Mixes Punk Rock and Metal sensibilities into a mid-tempo approach featuring a heavy, sludgy guitar sound, raspy vocals and angsty lyricism.",
+
     };
 
     // Old misspelled keys keep working.

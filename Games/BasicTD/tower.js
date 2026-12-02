@@ -325,6 +325,15 @@ class Medic extends PoweredTower {
         this.patients   = []
     }
 
+    get getDPS(){return this.cureAmount * 1000 * COOLDOWN_SCALE / this.fireRate}
+
+    getTooltipText(type) {
+        if(type == 'levelUp')  return `${this.getPriceToLevelUp()}${CURRENCY_SYMBOL} to level up`
+        else if(type == 'sell') return `Sell for: ${round(this.price * SELL_PERCENTAGE, 1)+CURRENCY_SYMBOL}`
+        else if(type == 'stats') return `CPS: ${round(this.getDPS, 1)}`
+        else return ''
+    }
+
     scan() {
         this.patients = this.game.getTowersInRange(this.pos, this.range)
             .filter(tower => tower !== this && tower.isDamaged)
